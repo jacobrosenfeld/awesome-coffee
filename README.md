@@ -86,6 +86,8 @@ See [Contributing](#contributing).
 
 - [Grind Conversion Chart](https://docs.google.com/spreadsheets/u/0/d/1kMxKTusCOqBkvBj3SsEXgo_qBItmK8NTp5QNZE2Eqm8/htmlview?pli=1#gid=1248531944) - Google Sheet to convert grind ratio across different popular grinders. 
 
+- [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) - Free 5-round daily browser quiz comparing mg of caffeine across drip coffee, espresso, cold brew, matcha, and Japanese green teas using verified USDA and MAFF data (backed by open [CC-BY-4.0 dataset](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data)).
+
 --------------------
 
 ## External Links
