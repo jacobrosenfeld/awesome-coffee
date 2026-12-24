@@ -80,6 +80,8 @@ See [Contributing](#contributing).
 
 - [FellowAiden-HomeAssistant](https://github.com/NewsGuyTor/FellowAiden-HomeAssistant) - This is a custom integration that brings your [Fellow Aiden](https://fave.co/4aWjBKI) coffee brewer into the Home Assistant universe. Because life’s too short for bad coffee and disconnected devices. Created by: [NewsGuyTor](https://github.com/NewsGuyTor)
 
+- [Coffee Corner Brew Ratio Calculator](https://coffeecorner.com/brew-ratio-calculator/) - Calculate coffee dose and brew water, with brewing method presets, shareable recipe links and printable brewing cards.
+
 ### Reference
 
 **[`^        back to top        ^`](#awesome-coffee-)**
