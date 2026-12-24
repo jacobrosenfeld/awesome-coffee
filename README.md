@@ -88,6 +88,8 @@ See [Contributing](#contributing).
 
 - [Grind Conversion Chart](https://docs.google.com/spreadsheets/u/0/d/1kMxKTusCOqBkvBj3SsEXgo_qBItmK8NTp5QNZE2Eqm8/htmlview?pli=1#gid=1248531944) - Google Sheet to convert grind ratio across different popular grinders. 
 
+- [Bloom Grinder Converter](https://www.parthjadhav.com/products/bloom/grinder-converter) - Convert a recipe's grinder setting to the nearest setting on another grinder, using estimated grind size in microns.
+
 --------------------
 
 ## External Links
